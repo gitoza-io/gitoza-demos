@@ -1,11 +1,11 @@
 ---
 title: Working with releases
-type: story
+tags:
+- handbook
+- releases
+type: bug
 status: open
 priority: medium
-tags:
-  - handbook
-  - releases
 reporter: Gitoza Handbook
 release: Gitoza_handbook/1.1.4
 ---
