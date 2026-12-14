@@ -1,14 +1,15 @@
 ---
 title: Backlog — polish handbook screenshots
-parent: GITO-PZWZHT
-priority: low
-reporter: Gitoza Handbook
-status: open
 tags:
 - Handbook
 - Backlog
 - Documentation
 type: task
+status: open
+priority: low
+assigned_to: Tester win
+reporter: Gitoza Handbook
+parent: GITO-PZWZHT
 ---
 
 # Backlog — polish handbook screenshots

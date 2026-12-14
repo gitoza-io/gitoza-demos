@@ -29,10 +29,12 @@ flowchart LR
 
 ## Playground vs remote repo
 
-| Workspace | After editing |
-|-----------|-----------------|
-| **Playground** | Click **Save** — commits locally only |
+
+| Workspace                       | After editing                                                     |
+| ------------------------------- | ----------------------------------------------------------------- |
+| **Playground**                  | Click **Save** — commits locally only                             |
 | **Remote repo** (this handbook) | Click **Sync** → review **Confirm Changes** → **Process** to push |
+
 
 ## Refresh workspace
 

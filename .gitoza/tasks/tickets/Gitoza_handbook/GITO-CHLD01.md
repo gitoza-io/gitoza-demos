@@ -1,12 +1,16 @@
 ---
 title: Child ticket example
+tags:
+- handbook
+- workflow
+- filters
+- dashboard
 type: task
 status: open
 priority: medium
-tags:
-  - handbook
+assigned_to: Gitoza Tester
 reporter: Gitoza Handbook
-parent: GITO-PARNT1
+parent: GITO-BUG001
 ---
 
 # Child ticket example

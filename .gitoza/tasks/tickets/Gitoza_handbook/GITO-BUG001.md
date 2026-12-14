@@ -1,11 +1,11 @@
 ---
 title: Example bug — broken login redirect
-type: bug
-status: open
-priority: high
 tags:
-  - handbook
-  - auth
+- handbook
+- auth
+type: story
+status: in_progress
+priority: medium
 reporter: Gitoza Handbook
 ---
 
