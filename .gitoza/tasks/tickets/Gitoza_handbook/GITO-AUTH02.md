@@ -3,7 +3,7 @@ title: Example bug — session expires on refresh
 tags:
 - Handbook
 type: bug
-status: open
+status: in_progress
 priority: high
 assigned_to: Gitoza Tester
 reporter: Gitoza Handbook
