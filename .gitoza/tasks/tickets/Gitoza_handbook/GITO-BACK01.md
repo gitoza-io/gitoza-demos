@@ -4,7 +4,7 @@ tags:
 - Handbook
 - Backlog
 - Documentation
-type: task
+type: bug
 status: open
 priority: low
 assigned_to: Tester win

@@ -8,7 +8,7 @@ tags:
 type: task
 status: open
 priority: medium
-assigned_to: Gitoza Tester
+assigned_to: Tester.W
 reporter: Gitoza Handbook
 parent: GITO-BUG001
 ---
