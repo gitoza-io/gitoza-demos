@@ -1,15 +1,15 @@
 ---
 title: Auth regression — session refresh
-status: active
-priority: high
-approve_status: approved
 tags:
-  - handbook
-  - auth
-  - regression
+- handbook
+- auth
+- regression
+status: active
+priority: medium
+approve_status: approved
 requirement_ids:
-  - GITO-AUTH02
-  - GITO-BUG001
+- GITO-AUTH02
+- GITO-BUG001
 ---
 
 # Auth regression — session refresh
