@@ -1,45 +1,36 @@
 ---
-title: Gitoza at a glance
-tags:
-- handbook
-- overview
+title: Hero demo — linked on disk
 status: published
+tags:
+  - handbook
+  - hero
+  - linking
 ---
 
-# Gitoza at a glance
+# Hero demo — linked on disk
 
-Gitoza is a desktop app for **test management in Git**. Your tickets, wiki, test cases, and runs are ordinary files in the repository — editable in Gitoza or in your IDE.
+Tickets, wiki, and tests stay connected in one Git workflow — open a case, jump to linked work, keep planning next to verification.
 
 ## Product map
 
 ```mermaid
-flowchart LR
-  subgraph planning [Planning]
-    Tickets
-    Releases
-    Wiki
+flowchart TB
+  subgraph planning [Planning in Git]
+    T[Tickets]
+    W[Wiki / Library]
   end
-  subgraph testing [Testing]
-    Dashboard
-    Repository
-    TestRun
-    Automation
+  subgraph testing [Verification in Git]
+    C[Test cases]
+    R[Test runs]
   end
-  Tickets --> Repository
-  Wiki --> Tickets
-  Releases --> Tickets
-  Repository --> TestRun
+  T <-->|body links| W
+  C -->|requirement_ids| T
+  R -->|Covers| T
+  T -->|Tested by| C
 ```
 
-## Sidebar areas
+Ordinary Markdown under `.gitoza/` — no accounts, no cloud TMS database.
 
-| Group | Views | Purpose |
-|-------|-------|---------|
-| **Planning** | Tickets, Releases, Library | Track work, plan releases, write docs |
-| **Testing** | Dashboard, Test Repository, Test Run, Test Automation | Manage cases, execute runs, view CI results |
+## Next
 
-## File-is-truth
-
-What you see in Gitoza is stored under `.gitoza/` in your repo. Edits in the app write YAML files; Git history keeps the audit trail.
-
-Continue: [[wiki:W-HBK004|App layout]] · [[wiki:W-HBK010|Tickets overview]] · [[wiki:W-HBK030|Tables, code, Mermaid]] · [[GITO-PZWZHT|Handbook welcome ticket]]
+→ [[GITO-BUG001|Example bug — broken login redirect]]
