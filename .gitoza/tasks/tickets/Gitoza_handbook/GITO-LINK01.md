@@ -32,7 +32,7 @@ See [[wiki:W-HBK021|Test Runs]] for the create-a-run walkthrough.
 
 Linking connects *what you plan* (tickets) with *what you verify* (cases and runs) without duplicating ids in ticket YAML.
 
-See: [[wiki:W-HBK022|Linking tickets and test cases]]
+See: [[wiki:W-HBK022|Linking tickets and test cases]] · [[wiki:W-HERO01|Hero demo — linked on disk]] · [[GITO-HERO1|Hero demo hub]]
 
 ```mermaid
 flowchart LR

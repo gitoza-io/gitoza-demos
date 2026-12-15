@@ -6,22 +6,17 @@ approve_status: approved
 tags:
   - handbook
   - auth
+  - hero
 requirement_ids:
   - GITO-BUG001
 ---
 
 # Verify login error message
 
+Covers [[GITO-BUG001|Example bug — broken login redirect]].
+
 ## Steps
 
 1. Open the login page.
-2. Enter invalid credentials.
-3. Submit the form.
-
-## Expected Result
-
-A clear error message is shown. Valid login redirects to the dashboard (see bug ticket [[GITO-BUG001]]).
-
-## Tested by link
-
-This case lists **GITO-BUG001** under Requirement IDs. Open that ticket to see this case under **Tested by**.
+2. Submit **invalid** credentials — expect a clear error.
+3. Submit **valid** credentials — expect the dashboard (not a blank page).

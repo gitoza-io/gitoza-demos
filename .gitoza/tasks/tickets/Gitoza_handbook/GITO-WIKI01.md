@@ -16,9 +16,11 @@ Ticket and wiki bodies share the same link syntax. Use the toolbar **Insert link
 
 ## Examples in this ticket
 
+- Hero product map: [[wiki:W-HERO01|Hero demo — linked on disk]]
 - Wiki welcome: [[wiki:W-HBK001|Welcome to the Gitoza Handbook]]
 - Linking syntax guide: [[wiki:W-HBK031|Linking syntax]]
 - Product map: [[wiki:W-HBK000|Gitoza at a glance]]
+- Mermaid page: [[wiki:W-HBK030|Tables, code blocks, and Mermaid]]
 
 ## Try it
 
